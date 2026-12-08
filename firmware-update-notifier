@@ -6,6 +6,9 @@
 # see <https://github.com/MestreLion/firmware-update-notifier>
 # Copyright (C) 2024 Rodrigo Silva (MestreLion) <linux@rodrigosilva.com>
 # License: GPLv3 or later, at your choice. See <http://www.gnu.org/licenses/gpl>
+#
+# TODO: Package compatible firmware in fwupdmgr format using firmware_packager:
+#       https://github.com/fwupd/fwupd/tree/main/contrib/firmware_packager
 #------------------------------------------------------------------------------
 
 set -Eeuo pipefail  # exit on any error
